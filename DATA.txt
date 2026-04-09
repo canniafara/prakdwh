@@ -1,0 +1,101 @@
+Usia;Kelompok
+8         ;Kanak Kanak         
+14        ;Remaja              
+22        ;Pemuda              
+13        ;Remaja              
+17        ;Pemuda              
+52        ;Dewasa              
+37        ;Dewasa              
+30        ;Dewasa              
+76        ;Tua                 
+67        ;Tua                 
+39        ;Dewasa              
+76        ;Tua                 
+7         ;Kanak Kanak         
+52        ;Dewasa              
+28        ;Dewasa              
+3         ;Balita              
+50        ;Dewasa              
+73        ;Tua                 
+56        ;Tua                 
+48        ;Dewasa              
+66        ;Tua                 
+76        ;Tua                 
+26        ;Dewasa              
+55        ;Tua                 
+16        ;Remaja              
+51        ;Dewasa              
+70        ;Tua                 
+34        ;Dewasa              
+55        ;Tua                 
+69        ;Tua                 
+5         ;Balita              
+42        ;Dewasa              
+32        ;Dewasa              
+62        ;Tua                 
+59        ;Tua                 
+78        ;Tua                 
+48        ;Dewasa              
+25        ;Dewasa              
+75        ;Tua                 
+14        ;Remaja              
+39        ;Dewasa              
+13        ;Remaja              
+77        ;Tua                 
+57        ;Tua                 
+75        ;Tua                 
+55        ;Tua                 
+66        ;Tua                 
+55        ;Tua                 
+11        ;Kanak Kanak         
+41        ;Dewasa              
+51        ;Dewasa              
+32        ;Dewasa              
+62        ;Tua                 
+41        ;Dewasa              
+63        ;Tua                 
+10        ;Kanak Kanak         
+20        ;Pemuda              
+73        ;Tua                 
+19        ;Pemuda              
+43        ;Dewasa              
+30        ;Dewasa              
+11        ;Kanak Kanak         
+3         ;Balita              
+25        ;Dewasa              
+31        ;Dewasa              
+41        ;Dewasa              
+51        ;Dewasa              
+42        ;Dewasa              
+73        ;Tua                 
+31        ;Dewasa              
+42        ;Dewasa              
+25        ;Dewasa              
+7         ;Kanak Kanak         
+20        ;Pemuda              
+56        ;Tua                 
+28        ;Dewasa              
+60        ;Tua                 
+62        ;Tua                 
+30        ;Dewasa              
+69        ;Tua                 
+38        ;Dewasa              
+43        ;Dewasa              
+48        ;Dewasa              
+76        ;Tua                 
+61        ;Tua                 
+73        ;Tua                 
+73        ;Tua                 
+70        ;Tua                 
+64        ;Tua                 
+41        ;Dewasa              
+5         ;Balita              
+60        ;Tua                 
+46        ;Dewasa              
+8         ;Kanak Kanak         
+72        ;Tua                 
+40        ;Dewasa              
+63        ;Tua                 
+6         ;Kanak Kanak         
+72        ;Tua                 
+64        ;Tua                 
